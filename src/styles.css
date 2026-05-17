@@ -1,0 +1,82 @@
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  font-family: Arial, sans-serif;
+  background: #0b1020;
+  color: white;
+}
+
+.app {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+.sidebar {
+  width: 280px;
+  background: #111827;
+  padding: 16px;
+  overflow-y: auto;
+  border-right: 1px solid #1f2937;
+}
+
+.sidebar button,
+.right-panel button {
+  display: block;
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 8px;
+  background: #1f2937;
+  color: white;
+  border: 1px solid #374151;
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.main-content {
+  display: flex;
+  flex: 1;
+}
+
+.graph-area {
+  flex: 1;
+}
+
+.graph-view {
+  width: 100%;
+  height: 100%;
+}
+
+.right-panel {
+  width: 380px;
+  background: #111827;
+  border-left: 1px solid #1f2937;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-panel,
+.gap-panel {
+  padding: 16px;
+  border-bottom: 1px solid #1f2937;
+}
+
+.gap-columns {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.gap-column h4 {
+  margin-bottom: 8px;
+}
+
+.chat-message {
+  background: #1f2937;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
